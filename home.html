@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inovação & Tecnologia | PinottiTech</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#FF114F',
+                        secondary: '#FF00A1',
+                        light: '#FE76FF',
+                        vibrant: '#7904EB',
+                        base: '#110458',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body {
+            background-color: #110458;
+            color: white;
+        }
+
+        .text-gradient {
+            background-clip: text;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-image: linear-gradient(to right, #FE76FF, #FF00A1);
+        }
+    </style>
+</head>
+
+<body class="bg-base text-white font-sans antialiased selection:bg-secondary selection:text-white">
+
+    <!-- Navbar -->
+    <nav class="container mx-auto px-6 py-6 flex justify-between items-center relative">
+        <a href="#" class="flex items-center gap-4 hover:opacity-80 transition-opacity">
+            <img src="img/logo.png" alt="PinottiTech" class="h-20 w-auto">
+            <span class="text-4xl font-bold tracking-tighter leading-none">
+                Pinotti<span class="text-primary">Tech</span>
+            </span>
+        </a>
+        <div class="hidden md:flex space-x-8 absolute left-1/2 -translate-x-1/2">
+            <a href="#hero" class="hover:text-light transition-colors">Início</a>
+            <a href="#services" class="hover:text-light transition-colors">Serviços</a>
+            <a href="#contact" class="hover:text-light transition-colors">Contato</a>
+        </div>
+        <a href="#contact"
+            class="hidden md:block px-6 py-2 border border-vibrant rounded-full hover:bg-vibrant/20 transition-all text-sm font-semibold">
+            Fale Comigo
+        </a>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="relative py-20 md:py-32 overflow-hidden">
+        <div class="container mx-auto px-6 relative z-10 text-center">
+            <h1 class="text-5xl md:text-7xl font-extrabold tracking-tight mb-6 leading-tight">
+                Construindo o <br>
+                <span class="text-gradient">Futuro Digital</span>
+            </h1>
+            <p class="text-lg md:text-xl text-gray-300 max-w-2xl mx-auto mb-10 leading-relaxed">
+                Desenvolvimento de soluções tecnológicas de alto desempenho. Código limpo, design moderno e experiências
+                inesquecíveis.
+            </p>
+            <div class="flex flex-col md:flex-row gap-4 justify-center">
+                <a href="#services"
+                    class="bg-[#FF114F] text-white px-8 py-4 rounded-full font-bold hover:bg-[#FF00A1] transition-all transform hover:scale-105 shadow-lg shadow-primary/30">
+                    Começar Agora
+                </a>
+                <a href="#contact"
+                    class="border border-[#7904EB] px-8 py-4 rounded-full font-bold hover:bg-[#7904EB]/20 transition-all text-white">
+                    Saiba Mais
+                </a>
+            </div>
+        </div>
+
+        <!-- Decoration -->
+        <div
+            class="absolute top-0 left-1/2 -translate-x-1/2 w-full h-full max-w-6xl -z-10 opacity-20 pointer-events-none">
+            <div class="absolute inset-0 bg-gradient-to-b from-vibrant/20 to-transparent blur-3xl rounded-full"></div>
+        </div>
+    </section>
+
+    <!-- Services Grid -->
+    <section id="services" class="py-20 bg-base">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-5xl font-bold mb-4">Soluções <span class="text-secondary">Premium</span>
+                </h2>
+                <p class="text-gray-400 max-w-xl mx-auto">Tecnologia de ponta aplicada ao seu negócio.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Card 1 -->
+                <div
+                    class="p-8 border border-[#7904EB] rounded-2xl bg-[#110458] hover:border-[#FF00A1] transition-all hover:-translate-y-2 group">
+                    <div
+                        class="mb-6 inline-block p-3 rounded-lg bg-vibrant/10 text-primary group-hover:bg-primary/10 group-hover:text-secondary transition-colors">
+                        <i data-lucide="monitor-check" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-3">Suporte Remoto</h3>
+                    <p class="text-gray-400 text-base leading-relaxed">
+                        Suporte técnico ágil e seguro com infraestrutura própria via RustDesk. Resolução de problemas
+                        instantânea e confiável.
+                    </p>
+                </div>
+
+                <!-- Card 2 -->
+                <div
+                    class="p-8 border border-[#7904EB] rounded-2xl bg-[#110458] hover:border-[#FF00A1] transition-all hover:-translate-y-2 group">
+                    <div
+                        class="mb-6 inline-block p-3 rounded-lg bg-vibrant/10 text-primary group-hover:bg-primary/10 group-hover:text-secondary transition-colors">
+                        <i data-lucide="mail-check" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-3">Google Workspace</h3>
+                    <p class="text-gray-400 text-base leading-relaxed">
+                        Criação e gestão completa de e-mails corporativos, usuários e arquivos. Organização e
+                        produtividade para sua equipe.
+                    </p>
+                </div>
+
+                <!-- Card 3 -->
+                <div
+                    class="p-8 border border-[#7904EB] rounded-2xl bg-[#110458] hover:border-[#FF00A1] transition-all hover:-translate-y-2 group">
+                    <div
+                        class="mb-6 inline-block p-3 rounded-lg bg-vibrant/10 text-primary group-hover:bg-primary/10 group-hover:text-secondary transition-colors">
+                        <i data-lucide="briefcase" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-3">Consultoria TI PME</h3>
+                    <p class="text-gray-400 text-base leading-relaxed">
+                        Diagnóstico e otimização de infraestrutura tecnológica. Soluções sob medida para pequenos e
+                        médios negócios.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Highlight Section -->
+    <section class="py-20">
+        <div class="container mx-auto px-6">
+            <div
+                class="rounded-3xl p-12 md:p-20 text-center bg-gradient-to-r from-[#7904EB] to-[#FF00A1] relative overflow-hidden shadow-2xl">
+                <!-- Background pattern overlay -->
+                <div class="absolute inset-0 opacity-10"
+                    style="background-image: radial-gradient(#fff 1px, transparent 1px); background-size: 20px 20px;">
+                </div>
+
+                <div class="relative z-10">
+                    <h2 class="text-3xl md:text-5xl font-bold text-white mb-6">Pronto para elevar o nível?</h2>
+                    <p class="text-white/90 text-lg max-w-2xl mx-auto mb-10">
+                        Transforme suas ideias em realidade digital com uma parceria técnica de excelência.
+                    </p>
+                    <a href="#contact"
+                        class="inline-block bg-white text-vibrant px-10 py-4 rounded-full font-bold hover:bg-gray-100 transition-all shadow-lg hover:shadow-xl transform hover:scale-105">
+                        Iniciar Projeto
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="py-12 border-t border-white/10">
+        <div class="container mx-auto px-6 flex flex-col md:flex-row justify-between items-center">
+            <div class="text-center md:text-left mb-6 md:mb-0">
+                <h4 class="text-2xl font-bold tracking-tight mb-2">PinottiTech</h4>
+                <p class="text-gray-500 text-sm">© 2026 Todos os direitos reservados.</p>
+            </div>
+
+            <div class="flex space-x-6">
+                <!-- Social Links using #FE76FF -->
+                <a href="#" class="text-[#FE76FF] hover:text-white transition-colors">
+                    <i data-lucide="github" class="w-6 h-6"></i>
+                </a>
+                <a href="#" class="text-[#FE76FF] hover:text-white transition-colors">
+                    <i data-lucide="linkedin" class="w-6 h-6"></i>
+                </a>
+                <a href="#" class="text-[#FE76FF] hover:text-white transition-colors">
+                    <i data-lucide="twitter" class="w-6 h-6"></i>
+                </a>
+                <a href="#" class="text-[#FE76FF] hover:text-white transition-colors">
+                    <i data-lucide="instagram" class="w-6 h-6"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Lucide Icons Script -->
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>
